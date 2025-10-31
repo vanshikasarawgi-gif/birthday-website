@@ -1,0 +1,79 @@
+body {
+  background: linear-gradient(135deg, #FFF1CB, #FFD6EC);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+
+h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 30px;
+  color: white;
+  text-shadow: 0 0 10px rgba(255, 105, 180, 0.8); /* soft pink glow */
+}
+
+.navbar-custom {
+  background: linear-gradient(90deg, #FF8F8F, #FFB6B6);
+  color: white;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-custom h1,
+.navbar-custom small {
+  color: white !important;
+}
+
+.navbar-custom img {
+  filter: brightness(0) invert(1); /* makes logo white if it's dark */
+}
+
+.card-img-top {
+  height: 250px;         /* adjust as you like — 200–300px works well */
+  object-fit: cover;     /* keeps image aspect ratio and crops excess */
+  width: 100%;           /* makes sure it fills the card width */
+  border-radius: 10px 10px 0
+   0;  /* optional: gives rounded top corners */
+}
+
+.card-img-top {
+  transition: transform 0.6s ease-in-out;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(255, 182, 193, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.03);
+  box-shadow: 0 8px 25px rgba(255, 182, 193, 0.5);
+}
+
+.card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border: none;
+  box-shadow: 0 6px 20px rgba(255, 182, 193, 0.3);
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(255, 182, 193, 0.5);
+}
+
+

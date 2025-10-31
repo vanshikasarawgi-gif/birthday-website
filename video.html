@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Surprise!!! lol</title>
+  <style>
+    /* 🌸 Same animated background as index.html */
+    body {
+      background: linear-gradient(135deg, #FFF1CB, #FFD6EC);
+      background-size: 180% 180%;
+      animation: gradient-animation 18s ease infinite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    @keyframes gradient-animation {
+      0% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    /* 🎥 Video styling */
+    video {
+      width: 100%;
+      max-width: 500px;
+      height: auto;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(255, 182, 193, 0.6);
+      display: block;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+  <video controls autoplay>
+    <source src="images/bdvideo.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
+</body>
+</html>
